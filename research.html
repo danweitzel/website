@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <nav class="nav-inner" aria-label="Main navigation">
       <a class="site-brand" href="./index.html">Daniel Weitzel</a>
@@ -58,10 +59,17 @@
     </nav>
   </header>
 
-  <main class="container-reading">
+  <main id="main-content" class="container-reading">
     <header class="page-header">
       <h1>Research</h1>
-      <p class="page-subtitle">Peer-reviewed publications, working papers, and datasets.</p>
+      <p class="page-subtitle">Peer-reviewed publications, book chapters, working papers, and datasets.</p>
+      <nav class="section-nav" aria-label="Research sections">
+        <a href="#peer-reviewed">Peer-Reviewed</a>
+        <a href="#book-chapters">Book Chapters</a>
+        <a href="#working-papers">Working Papers</a>
+        <a href="#work-in-progress">Work in Progress</a>
+        <a href="#datasets">Datasets</a>
+      </nav>
     </header>
 
     <section id="peer-reviewed" class="section-block">
@@ -176,6 +184,14 @@
       <ul class="pub-list">
         <li class="pub-item">
           <p class="pub-citation">
+            Daniel Weitzel (2026).
+            &ldquo;<span class="pub-title">The Consequences of Negative Campaigning in European Multi-Party Elections</span>.&rdquo;
+            In Marc Debus, Zeynep Somer-Topcu, and Margit Tavits (Eds.), <span class="pub-journal">Going Negative in Europe: Origins and Consequences of Negative Campaigning in Parliamentary Elections</span>. Oxford University Press.
+          </p>
+        </li>
+
+        <li class="pub-item">
+          <p class="pub-citation">
             Zeynep Somer-Topcu and Daniel Weitzel (2024).
             &ldquo;<span class="pub-title">Leadership Turnover and Electoral Outcomes of Social Democratic Parties</span>.&rdquo;
             In Silja H&auml;usermann and Herbert Kitschelt (Eds.), <span class="pub-journal">Beyond Social Democracy: Transformation of the Left in Emerging Knowledge Societies</span>. Cambridge University Press.
@@ -185,7 +201,6 @@
             <a class="tag-link" href="./files/drafts/leaders_presentation.pdf" target="_blank" rel="noopener noreferrer">Slides</a>
           </div>
           <details class="abstract-details"><summary>Chapter summary</summary><p>Pundits have linked frequent leadership changes to the decline of the German Social Democratic Party. This chapter asks whether leadership turnover and its frequency have contributed to the electoral performance of social democratic parties more broadly. Drawing on original party-leadership data from ten parliamentary democracies over three decades, it finds that the factors associated with leaders’ time in office vary across countries and regions, but that social democratic leaders do not face distinctive determinants of tenure.</p></details>
-        
         </li>
       </ul>
     </section>
@@ -195,20 +210,13 @@
       <ul class="pub-list">
         <li class="pub-item">
           <p class="pub-citation">
-            Daniel Weitzel.
-            &ldquo;<span class="pub-title">Valence Attacks in Multi-Party Elections</span>.&rdquo;
+            Sylvia Kritzinger, Katharina Pfaff, Sebastian Tschiatschek, and Daniel Weitzel (2025).
+            &ldquo;<span class="pub-title">Automated Split Questionnaire Design</span>.&rdquo;
             <em>Under Review.</em>
           </p>
-          <div class="pub-links">
-            <a class="tag-link" href="./files/drafts/valence_attack_preprint.pdf" target="_blank" rel="noopener noreferrer">Preprint</a>
-            <a class="tag-link" href="./files/drafts/valence_attack_poster.pdf" target="_blank" rel="noopener noreferrer">Poster</a>
-            <a class="tag-link" href="./files/drafts/valence_attack_presentation.pdf" target="_blank" rel="noopener noreferrer">Slides</a>
-          </div>
-          <details class="abstract-details"><summary>Abstract</summary><p>How do parties use attacks on opponents’ honesty, integrity, and competence in multiparty systems? The paper argues that parties are more likely to use these valence attacks when they appear legitimate to voters. Incumbency and issue ownership can increase perceived legitimacy and therefore make attacks more likely. An analysis of campaign data from 30 elections in ten European countries finds that valence attacks disproportionately target incumbents and are predominantly connected to substantive issues.</p></details>
-        
         </li>
 
-                <li class="pub-item">
+        <li class="pub-item">
           <p class="pub-citation">
             Gaurav Sood and Daniel Weitzel.
             &ldquo;<span class="pub-title">Not News: Provision of Apolitical News in the U.S. News Media</span>.&rdquo;
@@ -218,17 +226,16 @@
             <a class="tag-link" href="https://github.com/notnews/notwork_news" target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
           <details class="abstract-details"><summary>Abstract</summary><p>News media can support political participation and accountability, but comparatively little is known about how much news programming covers public affairs rather than apolitical topics. The paper analyzes approximately 1.2 million U.S. television-news transcripts from 2005 to 2017. It uses a machine-learning classifier trained on a labeled sample of New York Times articles and validated through hand coding. The analysis estimates that about 43 percent of television news concerns public affairs, broadly construed.</p></details>
-        
         </li>
 
-                <li class="pub-item">
+        <li class="pub-item">
           <p class="pub-citation">
             Robert C. Luskin, Gaurav Sood, and Daniel Weitzel.
             &ldquo;<span class="pub-title">Hidden Knowledge, Veiled Ignorance: Do People Know More &ndash; or Even Less &ndash; About Politics than Commonly Thought?</span>&rdquo;
           </p>
+          <details class="abstract-details"><summary>Abstract</summary><p>It has long been accepted that the public knows little about politics, but a number of revisionist studies claim that it knows appreciably more than conventional measures show: incorrect and &ldquo;don&rsquo;t know&rdquo; (DK) responses may conceal knowledge, questions may miss what people know, and coding may treat partially correct answers as wrong. This accounting neglects the other side of the ledger. Correct responses may be lucky guesses, shrewd inferences, or mere suspicion; questions may be too easy; and respondents may know more than the public from which they are drawn. We weigh both sides, adding randomized experiments in three online surveys (university alumni and staff in 2010, and Mechanical Turk workers in 2017) and a recount of the design of the knowledge items in the 2012 and 2016 American National Election Studies. The hidden knowledge the revisionists point to is small. Asking people to identify officials from photos rather than names lowers correct identification. Multiple-choice versions of open-ended items and multiple-choice probes of open-ended nonanswers add little once guessing is accounted for, and discouraging DKs changes little. Measures that ask for confidence rather than a choice find much less knowledge than multiple-choice items do. On balance, conventional measures more likely overstate than understate what people know.</p></details>
         </li>
-
-              </ul>
+      </ul>
     </section>
 
     <section id="work-in-progress" class="section-block">
@@ -252,13 +259,7 @@
             &ldquo;<span class="pub-title">Assumption-Free Uncertainty Estimates for Machine Learning Models</span>.&rdquo;
           </p>
         </li>
-        <li class="pub-item">
-          <p class="pub-citation">
-            Sylvia Kritzinger, Katharina Pfaff, Sebastian Tschiatschek, and Daniel Weitzel.
-            &ldquo;<span class="pub-title">Automated Split Questionnaire Design</span>.&rdquo;
-          </p>
-        </li>
-              </ul>
+      </ul>
     </section>
 
     <section id="datasets" class="section-block">

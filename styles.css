@@ -58,6 +58,23 @@ a:focus-visible {
   outline-offset: 2px;
 }
 
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.55rem 0.95rem;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 0 0 6px 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
 /* Header & Navigation */
 .site-header {
   position: sticky;
@@ -354,6 +371,23 @@ main {
   font-size: 0.98rem;
 }
 
+.section-nav {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1.1rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.section-nav a {
+  color: var(--text-muted);
+}
+
+.section-nav a:hover {
+  color: var(--accent);
+}
+
 .section-block {
   margin-bottom: 2.5rem;
 }
@@ -459,40 +493,6 @@ main {
   line-height: 1.6;
 }
 
-/* CV Page */
-.cv-header-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.cv-row {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 0.35rem 1.25rem;
-  margin-bottom: 0.7rem;
-  align-items: baseline;
-}
-
-.cv-date {
-  font-size: 0.9rem;
-  color: var(--text-subtle);
-  white-space: nowrap;
-}
-
-.cv-sub {
-  font-size: 0.93rem;
-  color: var(--text-muted);
-}
-
-.cv-columns {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
-}
-
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
@@ -567,44 +567,6 @@ main {
     width: 185px;
     height: 185px;
   }
-
-  .cv-row {
-    grid-template-columns: 1fr;
-  }
-
-  .cv-columns {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* Print styles for CV */
-@media print {
-  .site-header,
-  .site-footer,
-  .no-print {
-    display: none !important;
-  }
-
-  body {
-    font-size: 10.5pt;
-    line-height: 1.45;
-    color: #000;
-  }
-
-  .container-reading {
-    max-width: 100%;
-    padding: 0;
-  }
-
-  a {
-    color: #000;
-    text-decoration: none;
-  }
-
-  .section-block {
-    margin-bottom: 1.25rem;
-    break-inside: avoid-page;
-  }
 }
 
 
@@ -633,13 +595,10 @@ main {
   background: var(--surface);
   line-height: 1.65;
 }
-.social-text {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: -0.04em;
-}
-.nav-icons a:has(.social-text) { width: auto; min-width: 28px; padding: 0 0.25rem; }
-.profile-social a:has(.social-text) { font-size: 0.72rem; font-weight: 700; }
 .footer-links a { white-space: nowrap; }
 
-.cv-update-note { display: block; flex-basis: 100%; color: var(--text-subtle); font-size: 0.82rem; margin-top: -0.4rem; }
+.cv-update-note {
+  margin: 0.65rem 0 0;
+  color: var(--text-subtle);
+  font-size: 0.82rem;
+}
